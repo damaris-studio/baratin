@@ -48,7 +48,7 @@ Il existe trois types de manches : **définition**, **date** et **citation**.
 
 | Élément | Choix |
 | --- | --- |
-| Backend | PHP 8.2 (FPM), API JSON sur un framework maison |
+| Backend | PHP 8.5 (FPM), API JSON sur un framework maison |
 | Frontend | Framework JavaScript et framework SASS maison |
 | Base de données | PostgreSQL 16 |
 | Serveur web | nginx |
@@ -132,9 +132,13 @@ baratin/
 
 ## Documentation
 
-La conception (règles du jeu, modèle de données, contrat d’API, décisions d’architecture)
-est rédigée dans l’espace Linear de l’équipe. Les documents versionnés sont ajoutés dans
-`conception/`.
+La conception est rédigée dans l’espace Linear de l’équipe. Une copie d’une partie de ces
+documents se trouve dans [`conception/`](conception/README.md) :
+
+- [contrat d’API (OpenAPI 3)](conception/openapi.yaml)
+- [décisions d’architecture (ADR)](conception/adr/README.md)
+- [architecture des frameworks](conception/architecture/README.md)
+- [modèle de données](conception/modele-api/README.md)
 
 ## Contribuer
 
