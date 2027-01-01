@@ -81,7 +81,7 @@ Le conteneur est dans le framework et ne connaît aucune classe du jeu. **Les li
 
 ## Vérification
 
-Essai du 29/12/2026 avec un conteneur réduit, sur PHP 8.3.6. À refaire sur PHP 8.2 avec le vrai conteneur.
+Essai du 29/12/2026 avec un conteneur réduit, sur PHP 8.3.6. À refaire sur PHP 8.5 avec le vrai conteneur.
 
 | Essai | Résultat |
 | -- | -- |
